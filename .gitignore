@@ -11,6 +11,9 @@ CLAUDE.md
 public/refs/
 verification/
 
+# Vercel
+.vercel/
+
 # Environment
 .env
 .env.*

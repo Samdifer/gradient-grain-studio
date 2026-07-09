@@ -1,0 +1,8 @@
+# Third-party reference imagery — never deploy (see README)
+public/refs
+verification
+
+# Local tooling / personal config
+.claude
+CLAUDE.md
+.playwright-mcp
