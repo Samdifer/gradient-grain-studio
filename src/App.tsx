@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, useCallback } from "react";
 import { GLRenderer } from "./renderer";
-import type { Params, Preset } from "./types";
+import type { Params, Point, Preset } from "./types";
 import { Controls } from "./components/Controls";
 import { Drawer } from "./components/Drawer";
 import { EL_PALETTE, POINT_COUNTS, LAYOUTS, buildLayout, gridDims, elColorFor, type LayoutName } from "./palettes";
@@ -8,6 +8,34 @@ import { loadFavorites, persistFavorites, type Favorite } from "./storage";
 import presetData from "./presets.json";
 
 const PRESETS = presetData as unknown as Preset[];
+
+function nearestColor(pts: Point[], fx: number, fy: number): string {
+  let best = pts[0], bd = Infinity;
+  for (const p of pts) {
+    const d = (p.x - fx) * (p.x - fx) + (p.y - fy) * (p.y - fy);
+    if (d < bd) { bd = d; best = p; }
+  }
+  return best.color;
+}
+
+// CSS approximation of a preset's gradient, used when the reference PNG
+// isn't present (reference images are not distributed with the repo).
+function fallbackThumb(pr: Preset): string {
+  const c = (fx: number, fy: number) => nearestColor(pr.points, fx, fy);
+  return [
+    `radial-gradient(at 15% 20%, ${c(0, 0)}, transparent 60%)`,
+    `radial-gradient(at 85% 20%, ${c(1, 0)}, transparent 60%)`,
+    `radial-gradient(at 15% 80%, ${c(0, 1)}, transparent 60%)`,
+    `radial-gradient(at 85% 80%, ${c(1, 1)}, transparent 60%)`,
+    `linear-gradient(135deg, ${c(0.25, 0.25)}, ${c(0.5, 0.5)}, ${c(0.75, 0.75)})`,
+  ].join(", ");
+}
+
+function PresetThumb({ pr }: { pr: Preset }) {
+  const [missing, setMissing] = useState(false);
+  if (missing) return <div className="thumb" style={{ background: fallbackThumb(pr) }} title={pr.name} />;
+  return <img src={pr.ref} alt={pr.name} onError={() => setMissing(true)} />;
+}
 
 function presetToParams(pr: Preset, base?: Partial<Params>): Params {
   const { id, name, ref, ...rest } = pr;
@@ -232,7 +260,7 @@ export function App() {
         <span className="lbl">references</span>
         {PRESETS.map((pr) => (
           <div key={pr.id} className={"preset" + (pr.id === presetId ? " on" : "")} onClick={() => loadPreset(pr.id)}>
-            <img src={pr.ref} alt={pr.name} />
+            <PresetThumb pr={pr} />
             <div className="name">{pr.name}</div>
           </div>
         ))}

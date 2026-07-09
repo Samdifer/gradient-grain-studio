@@ -95,6 +95,7 @@ button.primary { background: linear-gradient(120deg, var(--accent-2), var(--acce
 .preset:hover { transform: translateY(-2px); }
 .preset.on { border-color: var(--accent); }
 .preset img { display: block; width: 100%; height: 56px; object-fit: cover; }
+.preset .thumb { display: block; width: 100%; height: 56px; }
 .preset .name { font-size: 10px; padding: 4px 6px; color: var(--dim); }
 
 .match { display: flex; align-items: center; gap: 8px; }
