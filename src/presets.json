@@ -1,0 +1,2264 @@
+[
+ {
+  "id": "r1",
+  "name": "Pro",
+  "ref": "refs/r1.png",
+  "points": [
+   {
+    "x": 0.0,
+    "y": 0.0,
+    "color": "#947da0"
+   },
+   {
+    "x": 0.2,
+    "y": 0.0,
+    "color": "#866386"
+   },
+   {
+    "x": 0.4,
+    "y": 0.0,
+    "color": "#865868"
+   },
+   {
+    "x": 0.6,
+    "y": 0.0,
+    "color": "#7a4843"
+   },
+   {
+    "x": 0.8,
+    "y": 0.0,
+    "color": "#6b3f42"
+   },
+   {
+    "x": 1.0,
+    "y": 0.0,
+    "color": "#776787"
+   },
+   {
+    "x": 0.0,
+    "y": 0.333,
+    "color": "#c46a63"
+   },
+   {
+    "x": 0.2,
+    "y": 0.333,
+    "color": "#c25547"
+   },
+   {
+    "x": 0.4,
+    "y": 0.333,
+    "color": "#c65540"
+   },
+   {
+    "x": 0.6,
+    "y": 0.333,
+    "color": "#ce6f3c"
+   },
+   {
+    "x": 0.8,
+    "y": 0.333,
+    "color": "#955e51"
+   },
+   {
+    "x": 1.0,
+    "y": 0.333,
+    "color": "#5e5e90"
+   },
+   {
+    "x": 0.0,
+    "y": 0.667,
+    "color": "#c45e4d"
+   },
+   {
+    "x": 0.2,
+    "y": 0.667,
+    "color": "#a93a30"
+   },
+   {
+    "x": 0.4,
+    "y": 0.667,
+    "color": "#a43730"
+   },
+   {
+    "x": 0.6,
+    "y": 0.667,
+    "color": "#c45d39"
+   },
+   {
+    "x": 0.8,
+    "y": 0.667,
+    "color": "#c48d62"
+   },
+   {
+    "x": 1.0,
+    "y": 0.667,
+    "color": "#8378a0"
+   },
+   {
+    "x": 0.0,
+    "y": 1.0,
+    "color": "#c46c5c"
+   },
+   {
+    "x": 0.2,
+    "y": 1.0,
+    "color": "#ad4b41"
+   },
+   {
+    "x": 0.4,
+    "y": 1.0,
+    "color": "#a4413b"
+   },
+   {
+    "x": 0.6,
+    "y": 1.0,
+    "color": "#c6603c"
+   },
+   {
+    "x": 0.8,
+    "y": 1.0,
+    "color": "#e2934c"
+   },
+   {
+    "x": 1.0,
+    "y": 1.0,
+    "color": "#c78a81"
+   }
+  ],
+  "power": 3.2,
+  "bg": "#0b1220",
+  "effect": "grain",
+  "amount": 0.3,
+  "grainScale": 2.2,
+  "mono": true,
+  "levels": 6,
+  "halftoneSize": 6,
+  "halftoneAngle": 45,
+  "contrast": 1.0,
+  "brightness": 0.0,
+  "vignette": 0.12,
+  "flow": 0.0,
+  "gradientMode": "grid",
+  "gridW": 6,
+  "gridH": 4
+ },
+ {
+  "id": "r2",
+  "name": "Creator",
+  "ref": "refs/r2.png",
+  "points": [
+   {
+    "x": 0.0,
+    "y": 0.0,
+    "color": "#97b6e1"
+   },
+   {
+    "x": 0.2,
+    "y": 0.0,
+    "color": "#88a7d7"
+   },
+   {
+    "x": 0.4,
+    "y": 0.0,
+    "color": "#8299c5"
+   },
+   {
+    "x": 0.6,
+    "y": 0.0,
+    "color": "#9b6c74"
+   },
+   {
+    "x": 0.8,
+    "y": 0.0,
+    "color": "#b15346"
+   },
+   {
+    "x": 1.0,
+    "y": 0.0,
+    "color": "#c67a70"
+   },
+   {
+    "x": 0.0,
+    "y": 0.333,
+    "color": "#7ca5de"
+   },
+   {
+    "x": 0.2,
+    "y": 0.333,
+    "color": "#6d9bdb"
+   },
+   {
+    "x": 0.4,
+    "y": 0.333,
+    "color": "#6391d2"
+   },
+   {
+    "x": 0.6,
+    "y": 0.333,
+    "color": "#82677c"
+   },
+   {
+    "x": 0.8,
+    "y": 0.333,
+    "color": "#942d20"
+   },
+   {
+    "x": 1.0,
+    "y": 0.333,
+    "color": "#a85248"
+   },
+   {
+    "x": 0.0,
+    "y": 0.667,
+    "color": "#878db3"
+   },
+   {
+    "x": 0.2,
+    "y": 0.667,
+    "color": "#757da9"
+   },
+   {
+    "x": 0.4,
+    "y": 0.667,
+    "color": "#856f87"
+   },
+   {
+    "x": 0.6,
+    "y": 0.667,
+    "color": "#a5574f"
+   },
+   {
+    "x": 0.8,
+    "y": 0.667,
+    "color": "#af422d"
+   },
+   {
+    "x": 1.0,
+    "y": 0.667,
+    "color": "#c26b58"
+   },
+   {
+    "x": 0.0,
+    "y": 1.0,
+    "color": "#b17874"
+   },
+   {
+    "x": 0.2,
+    "y": 1.0,
+    "color": "#a75f5a"
+   },
+   {
+    "x": 0.4,
+    "y": 1.0,
+    "color": "#ab584e"
+   },
+   {
+    "x": 0.6,
+    "y": 1.0,
+    "color": "#be6451"
+   },
+   {
+    "x": 0.8,
+    "y": 1.0,
+    "color": "#d07c5a"
+   },
+   {
+    "x": 1.0,
+    "y": 1.0,
+    "color": "#d9977e"
+   }
+  ],
+  "power": 3.2,
+  "bg": "#0b1220",
+  "effect": "grain",
+  "amount": 0.3,
+  "grainScale": 2.2,
+  "mono": true,
+  "levels": 6,
+  "halftoneSize": 6,
+  "halftoneAngle": 45,
+  "contrast": 1.0,
+  "brightness": 0.0,
+  "vignette": 0.12,
+  "flow": 0.0,
+  "gradientMode": "grid",
+  "gridW": 6,
+  "gridH": 4
+ },
+ {
+  "id": "r3",
+  "name": "Starter",
+  "ref": "refs/r3.png",
+  "points": [
+   {
+    "x": 0.0,
+    "y": 0.0,
+    "color": "#949add"
+   },
+   {
+    "x": 0.2,
+    "y": 0.0,
+    "color": "#8188d6"
+   },
+   {
+    "x": 0.4,
+    "y": 0.0,
+    "color": "#7178cd"
+   },
+   {
+    "x": 0.6,
+    "y": 0.0,
+    "color": "#656dc5"
+   },
+   {
+    "x": 0.8,
+    "y": 0.0,
+    "color": "#5b62bc"
+   },
+   {
+    "x": 1.0,
+    "y": 0.0,
+    "color": "#7a7ec5"
+   },
+   {
+    "x": 0.0,
+    "y": 0.333,
+    "color": "#878cda"
+   },
+   {
+    "x": 0.2,
+    "y": 0.333,
+    "color": "#7278d2"
+   },
+   {
+    "x": 0.4,
+    "y": 0.333,
+    "color": "#6a6fcc"
+   },
+   {
+    "x": 0.6,
+    "y": 0.333,
+    "color": "#5c62c1"
+   },
+   {
+    "x": 0.8,
+    "y": 0.333,
+    "color": "#5558b6"
+   },
+   {
+    "x": 1.0,
+    "y": 0.333,
+    "color": "#766cb0"
+   },
+   {
+    "x": 0.0,
+    "y": 0.667,
+    "color": "#878edb"
+   },
+   {
+    "x": 0.2,
+    "y": 0.667,
+    "color": "#7279d3"
+   },
+   {
+    "x": 0.4,
+    "y": 0.667,
+    "color": "#676bca"
+   },
+   {
+    "x": 0.6,
+    "y": 0.667,
+    "color": "#514dae"
+   },
+   {
+    "x": 0.8,
+    "y": 0.667,
+    "color": "#6b5098"
+   },
+   {
+    "x": 1.0,
+    "y": 0.667,
+    "color": "#a47490"
+   },
+   {
+    "x": 0.0,
+    "y": 1.0,
+    "color": "#8d93d5"
+   },
+   {
+    "x": 0.2,
+    "y": 1.0,
+    "color": "#807ec8"
+   },
+   {
+    "x": 0.4,
+    "y": 1.0,
+    "color": "#8171b8"
+   },
+   {
+    "x": 0.6,
+    "y": 1.0,
+    "color": "#8e6696"
+   },
+   {
+    "x": 0.8,
+    "y": 1.0,
+    "color": "#b4757b"
+   },
+   {
+    "x": 1.0,
+    "y": 1.0,
+    "color": "#cf8f87"
+   }
+  ],
+  "power": 3.2,
+  "bg": "#0b1220",
+  "effect": "grain",
+  "amount": 0.3,
+  "grainScale": 2.2,
+  "mono": true,
+  "levels": 6,
+  "halftoneSize": 6,
+  "halftoneAngle": 45,
+  "contrast": 1.0,
+  "brightness": 0.0,
+  "vignette": 0.12,
+  "flow": 0.0,
+  "gradientMode": "grid",
+  "gridW": 6,
+  "gridH": 4
+ },
+ {
+  "id": "r4",
+  "name": "Free",
+  "ref": "refs/r4.png",
+  "points": [
+   {
+    "x": 0.0,
+    "y": 0.0,
+    "color": "#5f719a"
+   },
+   {
+    "x": 0.2,
+    "y": 0.0,
+    "color": "#4f5e95"
+   },
+   {
+    "x": 0.4,
+    "y": 0.0,
+    "color": "#4f5892"
+   },
+   {
+    "x": 0.6,
+    "y": 0.0,
+    "color": "#3d4b7a"
+   },
+   {
+    "x": 0.8,
+    "y": 0.0,
+    "color": "#2c4069"
+   },
+   {
+    "x": 1.0,
+    "y": 0.0,
+    "color": "#485c80"
+   },
+   {
+    "x": 0.0,
+    "y": 0.333,
+    "color": "#4a5ea0"
+   },
+   {
+    "x": 0.2,
+    "y": 0.333,
+    "color": "#3c4c99"
+   },
+   {
+    "x": 0.4,
+    "y": 0.333,
+    "color": "#635f9f"
+   },
+   {
+    "x": 0.6,
+    "y": 0.333,
+    "color": "#585896"
+   },
+   {
+    "x": 0.8,
+    "y": 0.333,
+    "color": "#273872"
+   },
+   {
+    "x": 1.0,
+    "y": 0.333,
+    "color": "#2c4577"
+   },
+   {
+    "x": 0.0,
+    "y": 0.667,
+    "color": "#4e62a1"
+   },
+   {
+    "x": 0.2,
+    "y": 0.667,
+    "color": "#3e5395"
+   },
+   {
+    "x": 0.4,
+    "y": 0.667,
+    "color": "#696a97"
+   },
+   {
+    "x": 0.6,
+    "y": 0.667,
+    "color": "#7d6a92"
+   },
+   {
+    "x": 0.8,
+    "y": 0.667,
+    "color": "#625487"
+   },
+   {
+    "x": 1.0,
+    "y": 0.667,
+    "color": "#5c5d91"
+   },
+   {
+    "x": 0.0,
+    "y": 1.0,
+    "color": "#6c7ca5"
+   },
+   {
+    "x": 0.2,
+    "y": 1.0,
+    "color": "#5e6f99"
+   },
+   {
+    "x": 0.4,
+    "y": 1.0,
+    "color": "#86899f"
+   },
+   {
+    "x": 0.6,
+    "y": 1.0,
+    "color": "#a38289"
+   },
+   {
+    "x": 0.8,
+    "y": 1.0,
+    "color": "#ae7a7e"
+   },
+   {
+    "x": 1.0,
+    "y": 1.0,
+    "color": "#b08ea1"
+   }
+  ],
+  "power": 3.2,
+  "bg": "#0b1220",
+  "effect": "grain",
+  "amount": 0.3,
+  "grainScale": 2.2,
+  "mono": true,
+  "levels": 6,
+  "halftoneSize": 6,
+  "halftoneAngle": 45,
+  "contrast": 1.0,
+  "brightness": 0.0,
+  "vignette": 0.12,
+  "flow": 0.0,
+  "gradientMode": "grid",
+  "gridW": 6,
+  "gridH": 4
+ },
+ {
+  "id": "r5",
+  "name": "Scale",
+  "ref": "refs/r5.png",
+  "points": [
+   {
+    "x": 0.0,
+    "y": 0.0,
+    "color": "#91a4c1"
+   },
+   {
+    "x": 0.2,
+    "y": 0.0,
+    "color": "#4d6d9c"
+   },
+   {
+    "x": 0.4,
+    "y": 0.0,
+    "color": "#3f6293"
+   },
+   {
+    "x": 0.6,
+    "y": 0.0,
+    "color": "#3b5f8e"
+   },
+   {
+    "x": 0.8,
+    "y": 0.0,
+    "color": "#445265"
+   },
+   {
+    "x": 1.0,
+    "y": 0.0,
+    "color": "#6c6363"
+   },
+   {
+    "x": 0.0,
+    "y": 0.333,
+    "color": "#7691b6"
+   },
+   {
+    "x": 0.2,
+    "y": 0.333,
+    "color": "#23508b"
+   },
+   {
+    "x": 0.4,
+    "y": 0.333,
+    "color": "#315a8a"
+   },
+   {
+    "x": 0.6,
+    "y": 0.333,
+    "color": "#6d7e8c"
+   },
+   {
+    "x": 0.8,
+    "y": 0.333,
+    "color": "#987a69"
+   },
+   {
+    "x": 1.0,
+    "y": 0.333,
+    "color": "#846159"
+   },
+   {
+    "x": 0.0,
+    "y": 0.667,
+    "color": "#7698ba"
+   },
+   {
+    "x": 0.2,
+    "y": 0.667,
+    "color": "#356594"
+   },
+   {
+    "x": 0.4,
+    "y": 0.667,
+    "color": "#989796"
+   },
+   {
+    "x": 0.6,
+    "y": 0.667,
+    "color": "#d8ab85"
+   },
+   {
+    "x": 0.8,
+    "y": 0.667,
+    "color": "#906250"
+   },
+   {
+    "x": 1.0,
+    "y": 0.667,
+    "color": "#534c53"
+   },
+   {
+    "x": 0.0,
+    "y": 1.0,
+    "color": "#91b0ca"
+   },
+   {
+    "x": 0.2,
+    "y": 1.0,
+    "color": "#8799ab"
+   },
+   {
+    "x": 0.4,
+    "y": 1.0,
+    "color": "#dbb299"
+   },
+   {
+    "x": 0.6,
+    "y": 1.0,
+    "color": "#a57967"
+   },
+   {
+    "x": 0.8,
+    "y": 1.0,
+    "color": "#40363d"
+   },
+   {
+    "x": 1.0,
+    "y": 1.0,
+    "color": "#505a65"
+   }
+  ],
+  "power": 3.2,
+  "bg": "#0b1220",
+  "effect": "grain",
+  "amount": 0.3,
+  "grainScale": 2.2,
+  "mono": true,
+  "levels": 6,
+  "halftoneSize": 6,
+  "halftoneAngle": 45,
+  "contrast": 1.0,
+  "brightness": 0.0,
+  "vignette": 0.12,
+  "flow": 0.0,
+  "gradientMode": "grid",
+  "gridW": 6,
+  "gridH": 4
+ },
+ {
+  "id": "r6",
+  "name": "Business",
+  "ref": "refs/r6.png",
+  "points": [
+   {
+    "x": 0.0,
+    "y": 0.0,
+    "color": "#78a2c0"
+   },
+   {
+    "x": 0.2,
+    "y": 0.0,
+    "color": "#7699b9"
+   },
+   {
+    "x": 0.4,
+    "y": 0.0,
+    "color": "#c3adb6"
+   },
+   {
+    "x": 0.6,
+    "y": 0.0,
+    "color": "#deb2a2"
+   },
+   {
+    "x": 0.8,
+    "y": 0.0,
+    "color": "#e4b195"
+   },
+   {
+    "x": 1.0,
+    "y": 0.0,
+    "color": "#dca791"
+   },
+   {
+    "x": 0.0,
+    "y": 0.333,
+    "color": "#5b90b5"
+   },
+   {
+    "x": 0.2,
+    "y": 0.333,
+    "color": "#7a8ba9"
+   },
+   {
+    "x": 0.4,
+    "y": 0.333,
+    "color": "#c59b9e"
+   },
+   {
+    "x": 0.6,
+    "y": 0.333,
+    "color": "#d39887"
+   },
+   {
+    "x": 0.8,
+    "y": 0.333,
+    "color": "#ce8870"
+   },
+   {
+    "x": 1.0,
+    "y": 0.333,
+    "color": "#b56d60"
+   },
+   {
+    "x": 0.0,
+    "y": 0.667,
+    "color": "#749aba"
+   },
+   {
+    "x": 0.2,
+    "y": 0.667,
+    "color": "#968ea6"
+   },
+   {
+    "x": 0.4,
+    "y": 0.667,
+    "color": "#c39092"
+   },
+   {
+    "x": 0.6,
+    "y": 0.667,
+    "color": "#c98778"
+   },
+   {
+    "x": 0.8,
+    "y": 0.667,
+    "color": "#c1725f"
+   },
+   {
+    "x": 1.0,
+    "y": 0.667,
+    "color": "#9a5955"
+   },
+   {
+    "x": 0.0,
+    "y": 1.0,
+    "color": "#96acc4"
+   },
+   {
+    "x": 0.2,
+    "y": 1.0,
+    "color": "#a999ad"
+   },
+   {
+    "x": 0.4,
+    "y": 1.0,
+    "color": "#c39092"
+   },
+   {
+    "x": 0.6,
+    "y": 1.0,
+    "color": "#c78374"
+   },
+   {
+    "x": 0.8,
+    "y": 1.0,
+    "color": "#b76a5c"
+   },
+   {
+    "x": 1.0,
+    "y": 1.0,
+    "color": "#915e5e"
+   }
+  ],
+  "power": 3.2,
+  "bg": "#0b1220",
+  "effect": "grain",
+  "amount": 0.3,
+  "grainScale": 2.2,
+  "mono": true,
+  "levels": 6,
+  "halftoneSize": 6,
+  "halftoneAngle": 45,
+  "contrast": 1.0,
+  "brightness": 0.0,
+  "vignette": 0.12,
+  "flow": 0.0,
+  "gradientMode": "grid",
+  "gridW": 6,
+  "gridH": 4
+ },
+ {
+  "id": "r7",
+  "name": "Enterprise",
+  "ref": "refs/r7.png",
+  "points": [
+   {
+    "x": 0.0,
+    "y": 0.0,
+    "color": "#83b5d9"
+   },
+   {
+    "x": 0.2,
+    "y": 0.0,
+    "color": "#72a7d0"
+   },
+   {
+    "x": 0.4,
+    "y": 0.0,
+    "color": "#84afd1"
+   },
+   {
+    "x": 0.6,
+    "y": 0.0,
+    "color": "#b5bad0"
+   },
+   {
+    "x": 0.8,
+    "y": 0.0,
+    "color": "#9db6d3"
+   },
+   {
+    "x": 1.0,
+    "y": 0.0,
+    "color": "#82b4d9"
+   },
+   {
+    "x": 0.0,
+    "y": 0.333,
+    "color": "#5e8fba"
+   },
+   {
+    "x": 0.2,
+    "y": 0.333,
+    "color": "#6e89b0"
+   },
+   {
+    "x": 0.4,
+    "y": 0.333,
+    "color": "#7991b4"
+   },
+   {
+    "x": 0.6,
+    "y": 0.333,
+    "color": "#5884af"
+   },
+   {
+    "x": 0.8,
+    "y": 0.333,
+    "color": "#7092ba"
+   },
+   {
+    "x": 1.0,
+    "y": 0.333,
+    "color": "#94b0cf"
+   },
+   {
+    "x": 0.0,
+    "y": 0.667,
+    "color": "#405977"
+   },
+   {
+    "x": 0.2,
+    "y": 0.667,
+    "color": "#1d3a5d"
+   },
+   {
+    "x": 0.4,
+    "y": 0.667,
+    "color": "#2b496e"
+   },
+   {
+    "x": 0.6,
+    "y": 0.667,
+    "color": "#22466d"
+   },
+   {
+    "x": 0.8,
+    "y": 0.667,
+    "color": "#234d7c"
+   },
+   {
+    "x": 1.0,
+    "y": 0.667,
+    "color": "#5581ad"
+   },
+   {
+    "x": 0.0,
+    "y": 1.0,
+    "color": "#4b5766"
+   },
+   {
+    "x": 0.2,
+    "y": 1.0,
+    "color": "#243244"
+   },
+   {
+    "x": 0.4,
+    "y": 1.0,
+    "color": "#293d51"
+   },
+   {
+    "x": 0.6,
+    "y": 1.0,
+    "color": "#304e6f"
+   },
+   {
+    "x": 0.8,
+    "y": 1.0,
+    "color": "#2b5d8e"
+   },
+   {
+    "x": 1.0,
+    "y": 1.0,
+    "color": "#4e88b7"
+   }
+  ],
+  "power": 3.2,
+  "bg": "#0b1220",
+  "effect": "grain",
+  "amount": 0.3,
+  "grainScale": 2.2,
+  "mono": true,
+  "levels": 6,
+  "halftoneSize": 6,
+  "halftoneAngle": 45,
+  "contrast": 1.0,
+  "brightness": 0.0,
+  "vignette": 0.12,
+  "flow": 0.0,
+  "gradientMode": "grid",
+  "gridW": 6,
+  "gridH": 4
+ },
+ {
+  "id": "v1",
+  "name": "Signal",
+  "ref": "refs/v1.png",
+  "points": [
+   {
+    "x": 0.0,
+    "y": 0.0,
+    "color": "#0a1828"
+   },
+   {
+    "x": 0.2,
+    "y": 0.0,
+    "color": "#0e2847"
+   },
+   {
+    "x": 0.4,
+    "y": 0.0,
+    "color": "#195391"
+   },
+   {
+    "x": 0.6,
+    "y": 0.0,
+    "color": "#207ec0"
+   },
+   {
+    "x": 0.8,
+    "y": 0.0,
+    "color": "#22b9e2"
+   },
+   {
+    "x": 1.0,
+    "y": 0.0,
+    "color": "#22d3ee"
+   },
+   {
+    "x": 0.0,
+    "y": 0.333,
+    "color": "#102e54"
+   },
+   {
+    "x": 0.2,
+    "y": 0.333,
+    "color": "#133567"
+   },
+   {
+    "x": 0.4,
+    "y": 0.333,
+    "color": "#225ed5"
+   },
+   {
+    "x": 0.6,
+    "y": 0.333,
+    "color": "#2567e2"
+   },
+   {
+    "x": 0.8,
+    "y": 0.333,
+    "color": "#2d90e0"
+   },
+   {
+    "x": 1.0,
+    "y": 0.333,
+    "color": "#2c9fe2"
+   },
+   {
+    "x": 0.0,
+    "y": 0.667,
+    "color": "#102d52"
+   },
+   {
+    "x": 0.2,
+    "y": 0.667,
+    "color": "#11315c"
+   },
+   {
+    "x": 0.4,
+    "y": 0.667,
+    "color": "#1c509d"
+   },
+   {
+    "x": 0.6,
+    "y": 0.667,
+    "color": "#2773cd"
+   },
+   {
+    "x": 0.8,
+    "y": 0.667,
+    "color": "#349ae8"
+   },
+   {
+    "x": 1.0,
+    "y": 0.667,
+    "color": "#2f8ee1"
+   },
+   {
+    "x": 0.0,
+    "y": 1.0,
+    "color": "#0b1a2c"
+   },
+   {
+    "x": 0.2,
+    "y": 1.0,
+    "color": "#0e2542"
+   },
+   {
+    "x": 0.4,
+    "y": 1.0,
+    "color": "#17437e"
+   },
+   {
+    "x": 0.6,
+    "y": 1.0,
+    "color": "#1d57ae"
+   },
+   {
+    "x": 0.8,
+    "y": 1.0,
+    "color": "#1b51c5"
+   },
+   {
+    "x": 1.0,
+    "y": 1.0,
+    "color": "#1746c8"
+   }
+  ],
+  "gradientMode": "grid",
+  "gridW": 6,
+  "gridH": 4,
+  "power": 3.0,
+  "bg": "#0b1220",
+  "flow": 0.06,
+  "contrast": 1.05,
+  "brightness": 0.0,
+  "vignette": 0.15,
+  "effect": "grain",
+  "amount": 0.28,
+  "grainScale": 2.2,
+  "mono": true,
+  "levels": 6,
+  "halftoneSize": 6,
+  "halftoneAngle": 45
+ },
+ {
+  "id": "v2",
+  "name": "Spectrum",
+  "ref": "refs/v2.png",
+  "points": [
+   {
+    "x": 0.0,
+    "y": 0.0,
+    "color": "#1e3a8a"
+   },
+   {
+    "x": 0.2,
+    "y": 0.0,
+    "color": "#2a449d"
+   },
+   {
+    "x": 0.4,
+    "y": 0.0,
+    "color": "#435fc5"
+   },
+   {
+    "x": 0.6,
+    "y": 0.0,
+    "color": "#4682db"
+   },
+   {
+    "x": 0.8,
+    "y": 0.0,
+    "color": "#2fbbe9"
+   },
+   {
+    "x": 1.0,
+    "y": 0.0,
+    "color": "#22d3ee"
+   },
+   {
+    "x": 0.0,
+    "y": 0.333,
+    "color": "#3751c2"
+   },
+   {
+    "x": 0.2,
+    "y": 0.333,
+    "color": "#465ad9"
+   },
+   {
+    "x": 0.4,
+    "y": 0.333,
+    "color": "#655eeb"
+   },
+   {
+    "x": 0.6,
+    "y": 0.333,
+    "color": "#6762e9"
+   },
+   {
+    "x": 0.8,
+    "y": 0.333,
+    "color": "#6177e5"
+   },
+   {
+    "x": 1.0,
+    "y": 0.333,
+    "color": "#5491e3"
+   },
+   {
+    "x": 0.0,
+    "y": 0.667,
+    "color": "#3553d0"
+   },
+   {
+    "x": 0.2,
+    "y": 0.667,
+    "color": "#2862e9"
+   },
+   {
+    "x": 0.4,
+    "y": 0.667,
+    "color": "#545de6"
+   },
+   {
+    "x": 0.6,
+    "y": 0.667,
+    "color": "#855cf2"
+   },
+   {
+    "x": 0.8,
+    "y": 0.667,
+    "color": "#8b5cf1"
+   },
+   {
+    "x": 1.0,
+    "y": 0.667,
+    "color": "#9b5bd1"
+   },
+   {
+    "x": 0.0,
+    "y": 1.0,
+    "color": "#3b1f7a"
+   },
+   {
+    "x": 0.2,
+    "y": 1.0,
+    "color": "#433298"
+   },
+   {
+    "x": 0.4,
+    "y": 1.0,
+    "color": "#614dc4"
+   },
+   {
+    "x": 0.6,
+    "y": 1.0,
+    "color": "#8955d1"
+   },
+   {
+    "x": 0.8,
+    "y": 1.0,
+    "color": "#c34fb4"
+   },
+   {
+    "x": 1.0,
+    "y": 1.0,
+    "color": "#ec4899"
+   }
+  ],
+  "gradientMode": "grid",
+  "gridW": 6,
+  "gridH": 4,
+  "power": 3.0,
+  "bg": "#0b1220",
+  "flow": 0.06,
+  "contrast": 1.05,
+  "brightness": 0.0,
+  "vignette": 0.15,
+  "effect": "grain",
+  "amount": 0.28,
+  "grainScale": 2.2,
+  "mono": true,
+  "levels": 6,
+  "halftoneSize": 6,
+  "halftoneAngle": 45
+ },
+ {
+  "id": "v3",
+  "name": "Ember",
+  "ref": "refs/v3.png",
+  "points": [
+   {
+    "x": 0.0,
+    "y": 0.0,
+    "color": "#f7a83b"
+   },
+   {
+    "x": 0.2,
+    "y": 0.0,
+    "color": "#e5933b"
+   },
+   {
+    "x": 0.4,
+    "y": 0.0,
+    "color": "#ce7c34"
+   },
+   {
+    "x": 0.6,
+    "y": 0.0,
+    "color": "#bd743e"
+   },
+   {
+    "x": 0.8,
+    "y": 0.0,
+    "color": "#654f78"
+   },
+   {
+    "x": 1.0,
+    "y": 0.0,
+    "color": "#3a3f8f"
+   },
+   {
+    "x": 0.0,
+    "y": 0.333,
+    "color": "#d47538"
+   },
+   {
+    "x": 0.2,
+    "y": 0.333,
+    "color": "#c85c2c"
+   },
+   {
+    "x": 0.4,
+    "y": 0.333,
+    "color": "#c75f2b"
+   },
+   {
+    "x": 0.6,
+    "y": 0.333,
+    "color": "#bb694a"
+   },
+   {
+    "x": 0.8,
+    "y": 0.333,
+    "color": "#91597f"
+   },
+   {
+    "x": 1.0,
+    "y": 0.333,
+    "color": "#72518a"
+   },
+   {
+    "x": 0.0,
+    "y": 0.667,
+    "color": "#ca5630"
+   },
+   {
+    "x": 0.2,
+    "y": 0.667,
+    "color": "#c14c2e"
+   },
+   {
+    "x": 0.4,
+    "y": 0.667,
+    "color": "#b7473c"
+   },
+   {
+    "x": 0.6,
+    "y": 0.667,
+    "color": "#854cb7"
+   },
+   {
+    "x": 0.8,
+    "y": 0.667,
+    "color": "#7c4dc5"
+   },
+   {
+    "x": 1.0,
+    "y": 0.667,
+    "color": "#6857b8"
+   },
+   {
+    "x": 0.0,
+    "y": 1.0,
+    "color": "#e0531a"
+   },
+   {
+    "x": 0.2,
+    "y": 1.0,
+    "color": "#d2542a"
+   },
+   {
+    "x": 0.4,
+    "y": 1.0,
+    "color": "#aa545d"
+   },
+   {
+    "x": 0.6,
+    "y": 1.0,
+    "color": "#7d5798"
+   },
+   {
+    "x": 0.8,
+    "y": 1.0,
+    "color": "#425fd2"
+   },
+   {
+    "x": 1.0,
+    "y": 1.0,
+    "color": "#2563eb"
+   }
+  ],
+  "gradientMode": "grid",
+  "gridW": 6,
+  "gridH": 4,
+  "power": 3.0,
+  "bg": "#0b1220",
+  "flow": 0.06,
+  "contrast": 1.05,
+  "brightness": 0.0,
+  "vignette": 0.15,
+  "effect": "grain",
+  "amount": 0.28,
+  "grainScale": 2.2,
+  "mono": true,
+  "levels": 6,
+  "halftoneSize": 6,
+  "halftoneAngle": 45
+ },
+ {
+  "id": "e1",
+  "name": "Ember Muted",
+  "ref": "refs/e1.png",
+  "points": [
+   {
+    "x": 0.0,
+    "y": 0.0,
+    "color": "#c79a6b"
+   },
+   {
+    "x": 0.2,
+    "y": 0.0,
+    "color": "#bb8e67"
+   },
+   {
+    "x": 0.4,
+    "y": 0.0,
+    "color": "#ae8260"
+   },
+   {
+    "x": 0.6,
+    "y": 0.0,
+    "color": "#a17b62"
+   },
+   {
+    "x": 0.8,
+    "y": 0.0,
+    "color": "#665d6c"
+   },
+   {
+    "x": 1.0,
+    "y": 0.0,
+    "color": "#4a4f70"
+   },
+   {
+    "x": 0.0,
+    "y": 0.333,
+    "color": "#ad7b5d"
+   },
+   {
+    "x": 0.2,
+    "y": 0.333,
+    "color": "#a46c53"
+   },
+   {
+    "x": 0.4,
+    "y": 0.333,
+    "color": "#a77155"
+   },
+   {
+    "x": 0.6,
+    "y": 0.333,
+    "color": "#a37862"
+   },
+   {
+    "x": 0.8,
+    "y": 0.333,
+    "color": "#81696f"
+   },
+   {
+    "x": 1.0,
+    "y": 0.333,
+    "color": "#6d6071"
+   },
+   {
+    "x": 0.0,
+    "y": 0.667,
+    "color": "#a36952"
+   },
+   {
+    "x": 0.2,
+    "y": 0.667,
+    "color": "#9c614e"
+   },
+   {
+    "x": 0.4,
+    "y": 0.667,
+    "color": "#945d52"
+   },
+   {
+    "x": 0.6,
+    "y": 0.667,
+    "color": "#71607d"
+   },
+   {
+    "x": 0.8,
+    "y": 0.667,
+    "color": "#6c6083"
+   },
+   {
+    "x": 1.0,
+    "y": 0.667,
+    "color": "#68657f"
+   },
+   {
+    "x": 0.0,
+    "y": 1.0,
+    "color": "#b06a4a"
+   },
+   {
+    "x": 0.2,
+    "y": 1.0,
+    "color": "#a8694f"
+   },
+   {
+    "x": 0.4,
+    "y": 1.0,
+    "color": "#8f6760"
+   },
+   {
+    "x": 0.6,
+    "y": 1.0,
+    "color": "#766674"
+   },
+   {
+    "x": 0.8,
+    "y": 1.0,
+    "color": "#586887"
+   },
+   {
+    "x": 1.0,
+    "y": 1.0,
+    "color": "#4a6a8f"
+   }
+  ],
+  "gradientMode": "grid",
+  "gridW": 6,
+  "gridH": 4,
+  "power": 3.0,
+  "bg": "#0b1220",
+  "flow": 0.06,
+  "contrast": 1.06,
+  "brightness": 0.0,
+  "vignette": 0.15,
+  "effect": "grain",
+  "amount": 0.28,
+  "grainScale": 3.0,
+  "mono": true,
+  "levels": 6,
+  "halftoneSize": 6,
+  "halftoneAngle": 45
+ },
+ {
+  "id": "e2",
+  "name": "Ember Vivid",
+  "ref": "refs/e2.png",
+  "points": [
+   {
+    "x": 0.0,
+    "y": 0.0,
+    "color": "#ffb627"
+   },
+   {
+    "x": 0.2,
+    "y": 0.0,
+    "color": "#f79e2f"
+   },
+   {
+    "x": 0.4,
+    "y": 0.0,
+    "color": "#ee8136"
+   },
+   {
+    "x": 0.6,
+    "y": 0.0,
+    "color": "#dd734d"
+   },
+   {
+    "x": 0.8,
+    "y": 0.0,
+    "color": "#853abd"
+   },
+   {
+    "x": 1.0,
+    "y": 0.0,
+    "color": "#5b21f0"
+   },
+   {
+    "x": 0.0,
+    "y": 0.333,
+    "color": "#f17a2f"
+   },
+   {
+    "x": 0.2,
+    "y": 0.333,
+    "color": "#f35f23"
+   },
+   {
+    "x": 0.4,
+    "y": 0.333,
+    "color": "#f56523"
+   },
+   {
+    "x": 0.6,
+    "y": 0.333,
+    "color": "#e56c49"
+   },
+   {
+    "x": 0.8,
+    "y": 0.333,
+    "color": "#b54998"
+   },
+   {
+    "x": 1.0,
+    "y": 0.333,
+    "color": "#933eb9"
+   },
+   {
+    "x": 0.0,
+    "y": 0.667,
+    "color": "#ef5731"
+   },
+   {
+    "x": 0.2,
+    "y": 0.667,
+    "color": "#ef4a28"
+   },
+   {
+    "x": 0.4,
+    "y": 0.667,
+    "color": "#e74236"
+   },
+   {
+    "x": 0.6,
+    "y": 0.667,
+    "color": "#aa2ad0"
+   },
+   {
+    "x": 0.8,
+    "y": 0.667,
+    "color": "#9f29e2"
+   },
+   {
+    "x": 1.0,
+    "y": 0.667,
+    "color": "#7e4cd1"
+   },
+   {
+    "x": 0.0,
+    "y": 1.0,
+    "color": "#ff5722"
+   },
+   {
+    "x": 0.2,
+    "y": 1.0,
+    "color": "#f25632"
+   },
+   {
+    "x": 0.4,
+    "y": 1.0,
+    "color": "#ca5167"
+   },
+   {
+    "x": 0.6,
+    "y": 1.0,
+    "color": "#9552a8"
+   },
+   {
+    "x": 0.8,
+    "y": 1.0,
+    "color": "#476be5"
+   },
+   {
+    "x": 1.0,
+    "y": 1.0,
+    "color": "#1e7bff"
+   }
+  ],
+  "gradientMode": "grid",
+  "gridW": 6,
+  "gridH": 4,
+  "power": 3.0,
+  "bg": "#0b1220",
+  "flow": 0.06,
+  "contrast": 1.06,
+  "brightness": 0.0,
+  "vignette": 0.15,
+  "effect": "grain",
+  "amount": 0.28,
+  "grainScale": 3.0,
+  "mono": true,
+  "levels": 6,
+  "halftoneSize": 6,
+  "halftoneAngle": 45
+ },
+ {
+  "id": "e3",
+  "name": "Ember Glow",
+  "ref": "refs/e3.png",
+  "points": [
+   {
+    "x": 0.0,
+    "y": 0.0,
+    "color": "#9a7a5a"
+   },
+   {
+    "x": 0.2,
+    "y": 0.0,
+    "color": "#aa7d5a"
+   },
+   {
+    "x": 0.4,
+    "y": 0.0,
+    "color": "#c09065"
+   },
+   {
+    "x": 0.6,
+    "y": 0.0,
+    "color": "#b78d69"
+   },
+   {
+    "x": 0.8,
+    "y": 0.0,
+    "color": "#6b5d6b"
+   },
+   {
+    "x": 1.0,
+    "y": 0.0,
+    "color": "#454a68"
+   },
+   {
+    "x": 0.0,
+    "y": 0.333,
+    "color": "#c77246"
+   },
+   {
+    "x": 0.2,
+    "y": 0.333,
+    "color": "#f16d2b"
+   },
+   {
+    "x": 0.4,
+    "y": 0.333,
+    "color": "#e2773f"
+   },
+   {
+    "x": 0.6,
+    "y": 0.333,
+    "color": "#b87e70"
+   },
+   {
+    "x": 0.8,
+    "y": 0.333,
+    "color": "#8d5f95"
+   },
+   {
+    "x": 1.0,
+    "y": 0.333,
+    "color": "#755590"
+   },
+   {
+    "x": 0.0,
+    "y": 0.667,
+    "color": "#c26a4a"
+   },
+   {
+    "x": 0.2,
+    "y": 0.667,
+    "color": "#cc6843"
+   },
+   {
+    "x": 0.4,
+    "y": 0.667,
+    "color": "#b56359"
+   },
+   {
+    "x": 0.6,
+    "y": 0.667,
+    "color": "#8a50a9"
+   },
+   {
+    "x": 0.8,
+    "y": 0.667,
+    "color": "#7b40ed"
+   },
+   {
+    "x": 1.0,
+    "y": 0.667,
+    "color": "#734abe"
+   },
+   {
+    "x": 0.0,
+    "y": 1.0,
+    "color": "#9a6259"
+   },
+   {
+    "x": 0.2,
+    "y": 1.0,
+    "color": "#8b5e57"
+   },
+   {
+    "x": 0.4,
+    "y": 1.0,
+    "color": "#7b5a4d"
+   },
+   {
+    "x": 0.6,
+    "y": 1.0,
+    "color": "#7a5a50"
+   },
+   {
+    "x": 0.8,
+    "y": 1.0,
+    "color": "#5b5577"
+   },
+   {
+    "x": 1.0,
+    "y": 1.0,
+    "color": "#3f5572"
+   }
+  ],
+  "gradientMode": "grid",
+  "gridW": 6,
+  "gridH": 4,
+  "power": 3.0,
+  "bg": "#0b1220",
+  "flow": 0.06,
+  "contrast": 1.06,
+  "brightness": 0.0,
+  "vignette": 0.15,
+  "effect": "grain",
+  "amount": 0.28,
+  "grainScale": 3.0,
+  "mono": true,
+  "levels": 6,
+  "halftoneSize": 6,
+  "halftoneAngle": 45
+ },
+ {
+  "power": 3.0,
+  "bg": "#0a0d11",
+  "levels": 6,
+  "halftoneSize": 6,
+  "halftoneAngle": 45,
+  "mono": true,
+  "desaturate": true,
+  "effect": "analog",
+  "brightness": 0.0,
+  "id": "bg1",
+  "name": "Halftone Smoke",
+  "ref": "refs/bg1.png",
+  "gradientMode": "mesh",
+  "gridW": 6,
+  "gridH": 4,
+  "flow": 0.8,
+  "warpScale": 1.6,
+  "contrast": 1.7,
+  "vignette": 0.22,
+  "amount": 0.7,
+  "grainScale": 1.0,
+  "points": [
+   {
+    "x": 0.5,
+    "y": 0.4,
+    "color": "#dfe4ea",
+    "size": 1.9
+   },
+   {
+    "x": 0.1,
+    "y": 0.1,
+    "color": "#0c0f13",
+    "size": 1.0
+   },
+   {
+    "x": 0.9,
+    "y": 0.15,
+    "color": "#0d1014",
+    "size": 1.0
+   },
+   {
+    "x": 0.15,
+    "y": 0.9,
+    "color": "#0e1115",
+    "size": 1.0
+   },
+   {
+    "x": 0.85,
+    "y": 0.9,
+    "color": "#0a0d10",
+    "size": 1.0
+   },
+   {
+    "x": 0.72,
+    "y": 0.58,
+    "color": "#8b909a",
+    "size": 1.2
+   }
+  ]
+ },
+ {
+  "power": 3.0,
+  "bg": "#0a0d11",
+  "levels": 6,
+  "halftoneSize": 6,
+  "halftoneAngle": 45,
+  "mono": true,
+  "desaturate": true,
+  "effect": "analog",
+  "brightness": 0.0,
+  "id": "bg2",
+  "name": "Halftone Silk",
+  "ref": "refs/bg2.png",
+  "gradientMode": "mesh",
+  "gridW": 6,
+  "gridH": 4,
+  "flow": 0.62,
+  "warpScale": 2.2,
+  "contrast": 1.6,
+  "vignette": 0.16,
+  "amount": 0.72,
+  "grainScale": 1.0,
+  "points": [
+   {
+    "x": 0.3,
+    "y": 0.7,
+    "color": "#e8ecf1",
+    "size": 1.7
+   },
+   {
+    "x": 0.62,
+    "y": 0.38,
+    "color": "#cfd4db",
+    "size": 1.4
+   },
+   {
+    "x": 0.1,
+    "y": 0.2,
+    "color": "#0d1014",
+    "size": 1.0
+   },
+   {
+    "x": 0.9,
+    "y": 0.8,
+    "color": "#0b0e12",
+    "size": 1.0
+   },
+   {
+    "x": 0.86,
+    "y": 0.12,
+    "color": "#1a1f25",
+    "size": 1.0
+   }
+  ]
+ },
+ {
+  "power": 3.0,
+  "bg": "#0a0d11",
+  "levels": 6,
+  "halftoneSize": 6,
+  "halftoneAngle": 45,
+  "mono": true,
+  "desaturate": true,
+  "effect": "analog",
+  "brightness": 0.0,
+  "id": "bg3",
+  "name": "Halftone Sweep",
+  "ref": "refs/bg3.png",
+  "gradientMode": "grid",
+  "gridW": 2,
+  "gridH": 2,
+  "flow": 0.52,
+  "warpScale": 1.8,
+  "contrast": 1.5,
+  "vignette": 0.14,
+  "amount": 0.85,
+  "grainScale": 1.0,
+  "points": [
+   {
+    "x": 0.0,
+    "y": 0.0,
+    "color": "#eef1f4",
+    "size": 1.0
+   },
+   {
+    "x": 1.0,
+    "y": 0.0,
+    "color": "#9aa0a8",
+    "size": 1.0
+   },
+   {
+    "x": 0.0,
+    "y": 1.0,
+    "color": "#2c3137",
+    "size": 1.0
+   },
+   {
+    "x": 1.0,
+    "y": 1.0,
+    "color": "#070a0d",
+    "size": 1.0
+   }
+  ]
+ },
+ {
+  "power": 3.0,
+  "bg": "#0a0d11",
+  "levels": 6,
+  "halftoneSize": 6,
+  "halftoneAngle": 45,
+  "mono": true,
+  "desaturate": true,
+  "effect": "analog",
+  "brightness": 0.0,
+  "id": "bg4",
+  "name": "Halftone Grit",
+  "ref": "refs/bg4.png",
+  "gradientMode": "mesh",
+  "gridW": 6,
+  "gridH": 4,
+  "flow": 0.85,
+  "warpScale": 1.4,
+  "contrast": 1.95,
+  "vignette": 0.25,
+  "amount": 0.92,
+  "grainScale": 1.0,
+  "points": [
+   {
+    "x": 0.7,
+    "y": 0.3,
+    "color": "#eef2f6",
+    "size": 1.9
+   },
+   {
+    "x": 0.25,
+    "y": 0.7,
+    "color": "#e0e5ea",
+    "size": 1.5
+   },
+   {
+    "x": 0.15,
+    "y": 0.2,
+    "color": "#05070a",
+    "size": 1.0
+   },
+   {
+    "x": 0.8,
+    "y": 0.85,
+    "color": "#06080b",
+    "size": 1.0
+   },
+   {
+    "x": 0.45,
+    "y": 0.5,
+    "color": "#4a5058",
+    "size": 1.0
+   }
+  ]
+ },
+ {
+  "power": 3.0,
+  "bg": "#0b1220",
+  "gridW": 6,
+  "gridH": 4,
+  "gradientMode": "mesh",
+  "levels": 6,
+  "halftoneSize": 6,
+  "halftoneAngle": 45,
+  "mono": true,
+  "desaturate": false,
+  "warpScale": 3.0,
+  "blur": 34,
+  "blurMode": "gaussian",
+  "blurAngle": 0,
+  "chroma": 5,
+  "chromaAngle": 0,
+  "grainOverlay": 0.1,
+  "grainOverlaySize": 1.5,
+  "noiseBias": 0,
+  "flow": 0.12,
+  "contrast": 1.04,
+  "brightness": 0.03,
+  "vignette": 0.18,
+  "effect": "none",
+  "amount": 0.0,
+  "grainScale": 1.0,
+  "id": "fx1",
+  "name": "Defocused Bokeh",
+  "ref": "refs/fx1.png",
+  "points": [
+   {
+    "x": 0.25,
+    "y": 0.3,
+    "color": "#2563eb",
+    "size": 1.4
+   },
+   {
+    "x": 0.7,
+    "y": 0.25,
+    "color": "#22d3ee",
+    "size": 1.2
+   },
+   {
+    "x": 0.55,
+    "y": 0.7,
+    "color": "#8b5cf6",
+    "size": 1.4
+   },
+   {
+    "x": 0.85,
+    "y": 0.8,
+    "color": "#ec4899",
+    "size": 1.0
+   },
+   {
+    "x": 0.15,
+    "y": 0.8,
+    "color": "#1e3a8a",
+    "size": 1.2
+   }
+  ]
+ },
+ {
+  "power": 3.0,
+  "bg": "#0b1220",
+  "gridW": 6,
+  "gridH": 4,
+  "gradientMode": "mesh",
+  "levels": 6,
+  "halftoneSize": 6,
+  "halftoneAngle": 45,
+  "mono": true,
+  "desaturate": false,
+  "warpScale": 2.0,
+  "blur": 10,
+  "blurMode": "gaussian",
+  "blurAngle": 0,
+  "chroma": 0,
+  "chromaAngle": 0,
+  "grainOverlay": 0.06,
+  "grainOverlaySize": 1.5,
+  "noiseBias": 0,
+  "flow": 0.3,
+  "contrast": 1.12,
+  "brightness": 0.0,
+  "vignette": 0.32,
+  "effect": "fractal",
+  "amount": 0.5,
+  "grainScale": 2.0,
+  "id": "fx2",
+  "name": "Fractal Fog",
+  "ref": "refs/fx2.png",
+  "points": [
+   {
+    "x": 0.3,
+    "y": 0.4,
+    "color": "#3a4a66",
+    "size": 1.3
+   },
+   {
+    "x": 0.7,
+    "y": 0.5,
+    "color": "#0f1622",
+    "size": 1.2
+   },
+   {
+    "x": 0.5,
+    "y": 0.72,
+    "color": "#223349",
+    "size": 1.3
+   },
+   {
+    "x": 0.18,
+    "y": 0.82,
+    "color": "#0c1320",
+    "size": 1.1
+   },
+   {
+    "x": 0.85,
+    "y": 0.25,
+    "color": "#46587a",
+    "size": 1.2
+   }
+  ]
+ },
+ {
+  "power": 3.0,
+  "bg": "#0b1220",
+  "gridW": 6,
+  "gridH": 4,
+  "gradientMode": "mesh",
+  "levels": 6,
+  "halftoneSize": 6,
+  "halftoneAngle": 45,
+  "mono": true,
+  "desaturate": false,
+  "warpScale": 3.0,
+  "blur": 32,
+  "blurMode": "motion",
+  "blurAngle": 22,
+  "chroma": 3,
+  "chromaAngle": 0,
+  "grainOverlay": 0.08,
+  "grainOverlaySize": 1.5,
+  "noiseBias": 0,
+  "flow": 0.1,
+  "contrast": 1.06,
+  "brightness": 0.0,
+  "vignette": 0.15,
+  "effect": "grain",
+  "amount": 0.06,
+  "grainScale": 1.5,
+  "id": "fx3",
+  "name": "Motion Streak",
+  "ref": "refs/fx3.png",
+  "points": [
+   {
+    "x": 0.2,
+    "y": 0.3,
+    "color": "#2563eb",
+    "size": 1.3
+   },
+   {
+    "x": 0.6,
+    "y": 0.4,
+    "color": "#22d3ee",
+    "size": 1.2
+   },
+   {
+    "x": 0.8,
+    "y": 0.7,
+    "color": "#8b5cf6",
+    "size": 1.3
+   },
+   {
+    "x": 0.4,
+    "y": 0.8,
+    "color": "#1746c8",
+    "size": 1.2
+   }
+  ]
+ }
+]

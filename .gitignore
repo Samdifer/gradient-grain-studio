@@ -1,0 +1,20 @@
+# Dependencies / build
+node_modules/
+dist/
+
+# Local tooling & personal config (not for the public repo)
+.claude/
+CLAUDE.md
+
+# Reference images — third-party (ElevenLabs) assets, kept local only.
+# Drop your own PNGs in public/refs/ — see README "How presets were built".
+public/refs/
+verification/
+
+# Environment
+.env
+.env.*
+
+# OS / editor noise
+.DS_Store
+*.local
