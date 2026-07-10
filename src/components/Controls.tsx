@@ -1,3 +1,4 @@
+import { useState, type ReactNode } from "react";
 import type { Params, EffectMode } from "../types";
 import type { LayoutName } from "../palettes";
 
@@ -11,9 +12,35 @@ function Slider({ label, value, min, max, step, fmt, onChange }: {
         <label>{label}</label>
         <span className="val">{fmt ? fmt(value) : value}</span>
       </div>
-      <input type="range" min={min} max={max} step={step} value={value}
+      <input type="range" min={min} max={max} step={step} value={value} aria-label={label}
         onChange={(e) => onChange(parseFloat(e.target.value))} />
     </div>
+  );
+}
+
+const SECTIONS_KEY = "ggs.sections.v1";
+function loadSections(): Record<string, boolean> {
+  try { return JSON.parse(localStorage.getItem(SECTIONS_KEY) || "{}"); } catch { return {}; }
+}
+
+function Section({ id, title, defaultOpen = false, children }: {
+  id: string; title: ReactNode; defaultOpen?: boolean; children: ReactNode;
+}) {
+  const [open, setOpen] = useState<boolean>(() => loadSections()[id] ?? defaultOpen);
+  const toggle = () => setOpen((o) => {
+    const next = !o;
+    const all = loadSections(); all[id] = next;
+    try { localStorage.setItem(SECTIONS_KEY, JSON.stringify(all)); } catch {}
+    return next;
+  });
+  return (
+    <section className={open ? "" : "closed"}>
+      <h3 className="sec-head" role="button" aria-expanded={open} onClick={toggle}>
+        <span>{title}</span>
+        <span className="chev">{open ? "▾" : "▸"}</span>
+      </h3>
+      {open && children}
+    </section>
   );
 }
 
@@ -43,31 +70,41 @@ export function Controls({ p, patch, sel, setSel, addPoint, removePoint, setPoin
   exportPNG: () => void;
 }) {
   const effects: EffectMode[] = ["none", "grain", "dither", "halftone", "analog", "scanlines", "fractal"];
+  const cur = p.points[sel];
+  const spatial = p.gradientMode === "grid" && p.points.length === p.gridW * p.gridH;
   return (
     <aside className="panel">
-      <section>
-        <h3>Color Points · {p.points.length}</h3>
-        <div className="points">
+      <Section id="points" title={<>Color Points · {p.points.length}</>} defaultOpen>
+        <div className="point-grid" style={{ gridTemplateColumns: `repeat(${spatial ? p.gridW : 8}, 1fr)` }}>
           {p.points.map((pt, i) => (
-            <div key={i} className={"pt" + (i === sel ? " sel" : "")} onClick={() => setSel(i)}>
-              <span className="sw" style={{ background: pt.color }} />
-              <input type="color" value={pt.color} onClick={(e) => e.stopPropagation()}
-                onChange={(e) => setPointColor(i, e.target.value)} />
-              <span className="xy">{pt.x.toFixed(2)},{pt.y.toFixed(2)} · s{(pt.size ?? 1).toFixed(1)}</span>
-              <button onClick={(e) => { e.stopPropagation(); removePoint(i); }} title="remove">×</button>
-            </div>
+            <button key={i} className={"cell" + (i === sel ? " sel" : "")} style={{ background: pt.color }}
+              title={`point ${i + 1} · ${pt.color}`} aria-label={`select point ${i + 1}, color ${pt.color}`}
+              onClick={() => setSel(i)} />
           ))}
         </div>
+        {spatial
+          ? <p className="mini" style={{ marginTop: 6 }}>The grid mirrors the canvas — click a cell to select that color point.</p>
+          : <p className="mini" style={{ marginTop: 6 }}>Freeform points in canvas order — click to select, drag the dots on the canvas to move.</p>}
 
-        {p.points[sel] && (
-          <Slider label={`point ${sel + 1} size`} value={p.points[sel].size ?? 1} min={0.2} max={3} step={0.05}
+        {cur && (
+          <div className="pt-detail">
+            <input type="color" value={cur.color} aria-label={`point ${sel + 1} color`}
+              onChange={(e) => setPointColor(sel, e.target.value)} />
+            <span className="hex">{cur.color}</span>
+            <span className="xy">x {cur.x.toFixed(2)} · y {cur.y.toFixed(2)}</span>
+            <button onClick={() => removePoint(sel)} title="remove this point" aria-label={`remove point ${sel + 1}`}>×</button>
+          </div>
+        )}
+        {cur && (
+          <Slider label={`point ${sel + 1} size`} value={cur.size ?? 1} min={0.2} max={3} step={0.05}
             fmt={(v) => v.toFixed(2)} onChange={(v) => setPointSize(sel, v)} />
         )}
 
         <div className="mini" style={{ marginTop: 10 }}>ElevenLabs swatches — click to apply to point {sel + 1}</div>
         <div className="swatches">
           {elPalette.map((c) => (
-            <button key={c} className="swatch" style={{ background: c }} title={c} onClick={() => applySwatch(c)} />
+            <button key={c} className="swatch" style={{ background: c }} title={c}
+              aria-label={`apply ${c} to point ${sel + 1}`} onClick={() => applySwatch(c)} />
           ))}
         </div>
         <button onClick={fillFromPalette} style={{ width: "100%", marginTop: 6 }}>↺ recolor all from EL palette</button>
@@ -76,19 +113,20 @@ export function Controls({ p, patch, sel, setSel, addPoint, removePoint, setPoin
           <button onClick={addPoint}>+ point</button>
           <button onClick={extract} title="Sample the current reference into a 6×4 color grid">⟳ extract from ref</button>
         </div>
+      </Section>
 
-        <h3 style={{ marginTop: 16 }}>Randomize</h3>
+      <Section id="randomize" title="Randomize">
         <div className="seg">
           <button onClick={randomizePositions}>positions</button>
           <button onClick={randomizeSizes}>sizes</button>
           <button onClick={randomizeColors}>colors</button>
         </div>
-        <button className="primary" style={{ width: "100%", marginTop: 8 }} onClick={randomizeAll}>⟳ randomize all (layout + colors + seed)</button>
+        <button className="primary" style={{ width: "100%", marginTop: 8 }} onClick={randomizeAll}
+          title="new layout + colors + grain seed">⟳ randomize all</button>
         <p className="mini">Positions &amp; sizes randomize in <b>mesh</b> mode. Drag dots on the canvas to move them; double-click to add.</p>
-      </section>
+      </Section>
 
-      <section>
-        <h3>Distribution</h3>
+      <Section id="distribution" title="Distribution">
         <label style={{ fontSize: 11, color: "var(--dim)" }}>point count</label>
         <div className="seg" style={{ margin: "6px 0 12px" }}>
           {counts.map((n) => (
@@ -102,10 +140,9 @@ export function Controls({ p, patch, sel, setSel, addPoint, removePoint, setPoin
           ))}
         </div>
         <p className="mini">Counts step 4 → 32. <b>grid</b> keeps the smooth bilinear field; the others scatter points (mesh) into ElevenLabs-style distributions.</p>
-      </section>
+      </Section>
 
-      <section>
-        <h3>Gradient</h3>
+      <Section id="gradient" title="Gradient">
         <div className="seg" style={{ marginBottom: 10 }}>
           <button className={p.gradientMode === "grid" ? "on" : ""} onClick={() => patch({ gradientMode: "grid" })}>grid {p.gridW}×{p.gridH}</button>
           <button className={p.gradientMode === "mesh" ? "on" : ""} onClick={() => patch({ gradientMode: "mesh" })}>mesh</button>
@@ -117,11 +154,10 @@ export function Controls({ p, patch, sel, setSel, addPoint, removePoint, setPoin
         {p.flow > 0 && (
           <Slider label="warp scale" value={p.warpScale ?? 3} min={0.5} max={8} step={0.1} fmt={(v) => v.toFixed(1)} onChange={(v) => patch({ warpScale: v })} />
         )}
-        <div className="row"><label>base color</label><input type="color" value={p.bg} onChange={(e) => patch({ bg: e.target.value })} /></div>
-      </section>
+        <div className="row"><label>base color</label><input type="color" value={p.bg} aria-label="base color" onChange={(e) => patch({ bg: e.target.value })} /></div>
+      </Section>
 
-      <section>
-        <h3>Texture</h3>
+      <Section id="texture" title="Texture" defaultOpen>
         <div className="effects">
           {effects.map((e) => (
             <button key={e} className={p.effect === e ? "on" : ""} onClick={() => patch({ effect: e })}>{e}</button>
@@ -153,19 +189,17 @@ export function Controls({ p, patch, sel, setSel, addPoint, removePoint, setPoin
         )}
         {p.effect === "analog" && <p className="mini">Stochastic print dither — ink density follows luminance. Pair with <b>monochrome</b> + <b>flow</b> for the halftone look.</p>}
         {p.effect === "fractal" && <p className="mini">Organic fbm cloud mottle — atmospheric texture, not per-pixel grain.</p>}
-      </section>
+      </Section>
 
-      <section>
-        <h3>Grain Overlay</h3>
+      <Section id="grain-overlay" title="Grain Overlay">
         <Slider label="overlay amount" value={p.grainOverlay ?? 0} min={0} max={0.6} step={0.01} fmt={(v) => v.toFixed(2)} onChange={(v) => patch({ grainOverlay: v })} />
         {(p.grainOverlay ?? 0) > 0 && (
           <Slider label="overlay grain size" value={p.grainOverlaySize ?? 1.5} min={1} max={10} step={0.5} fmt={(v) => v.toFixed(1) + "px"} onChange={(v) => patch({ grainOverlaySize: v })} />
         )}
         <p className="mini">A fine grain layered on top of <i>any</i> texture (or a clean gradient) — stack it for extra grit.</p>
-      </section>
+      </Section>
 
-      <section>
-        <h3>Tone</h3>
+      <Section id="tone" title="Tone">
         <div className="row"><label>monochrome (B&amp;W)</label>
           <button className={p.desaturate ? "primary" : ""} onClick={() => patch({ desaturate: !p.desaturate })}>{p.desaturate ? "on" : "off"}</button>
         </div>
@@ -184,24 +218,26 @@ export function Controls({ p, patch, sel, setSel, addPoint, removePoint, setPoin
         <Slider label="contrast" value={p.contrast} min={0.5} max={2.4} step={0.01} fmt={(v) => v.toFixed(2)} onChange={(v) => patch({ contrast: v })} />
         <Slider label="brightness" value={p.brightness} min={-0.3} max={0.3} step={0.01} fmt={(v) => v.toFixed(2)} onChange={(v) => patch({ brightness: v })} />
         <Slider label="vignette (edge fade)" value={p.vignette} min={0} max={0.8} step={0.01} fmt={(v) => v.toFixed(2)} onChange={(v) => patch({ vignette: v })} />
-      </section>
+      </Section>
 
-      <section>
-        <h3>Lens FX</h3>
+      <Section id="lens-fx" title="Lens FX">
         <Slider label="chromatic aberration" value={p.chroma ?? 0} min={0} max={24} step={0.5} fmt={(v) => v.toFixed(1) + "px"} onChange={(v) => patch({ chroma: v })} />
         {(p.chroma ?? 0) > 0 && (
           <Slider label="split angle" value={p.chromaAngle ?? 0} min={0} max={180} step={1} fmt={(v) => v + "°"} onChange={(v) => patch({ chromaAngle: v })} />
         )}
         <p className="mini">RGB-split fringing — pairs with blur for a glassy / lens look.</p>
-      </section>
+      </Section>
 
-      <section>
-        <h3>Output</h3>
-        <div className="row"><label>width</label><input type="number" value={p.width} style={{ width: 90 }} onChange={(e) => patch({ width: Math.max(16, +e.target.value | 0) })} /></div>
-        <div className="row"><label>height</label><input type="number" value={p.height} style={{ width: 90 }} onChange={(e) => patch({ height: Math.max(16, +e.target.value | 0) })} /></div>
+      <Section id="output" title="Output">
+        <div className="row"><label>width</label><input type="number" value={p.width} style={{ width: 90 }} aria-label="output width" onChange={(e) => patch({ width: Math.max(16, +e.target.value | 0) })} /></div>
+        <div className="row"><label>height</label><input type="number" value={p.height} style={{ width: 90 }} aria-label="output height" onChange={(e) => patch({ height: Math.max(16, +e.target.value | 0) })} /></div>
         <div className="row"><label>seed {p.seed.toFixed(0)}</label><button onClick={randomize}>⟳ randomize</button></div>
-        <button className="primary" style={{ width: "100%", marginTop: 10, padding: 11 }} onClick={exportPNG}>↓ export PNG</button>
-      </section>
+      </Section>
+
+      <div className="export-bar">
+        <span className="dims">{p.width}×{p.height}</span>
+        <button className="primary" onClick={exportPNG}>↓ export PNG</button>
+      </div>
     </aside>
   );
 }

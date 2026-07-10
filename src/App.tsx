@@ -54,6 +54,7 @@ export function App() {
   const [err, setErr] = useState<string | null>(null);
 
   const [showRef, setShowRef] = useState(true);
+  const [showHandles, setShowHandles] = useState(true);
   const [refOpacity, setRefOpacity] = useState(0);
   const [match, setMatch] = useState<number | null>(null);
 
@@ -229,6 +230,8 @@ export function App() {
           <div className="bar"><i style={{ width: `${match ?? 0}%` }} /></div>
           <span className="pct">{match === null ? "—" : match.toFixed(1) + "%"}</span>
         </div>
+        <button className={showHandles ? "" : "primary"} title={showHandles ? "hide the color-point dots to see the artwork clean" : "show the color-point dots"}
+          onClick={() => setShowHandles((v) => !v)}>{showHandles ? "◎ hide dots" : "◉ show dots"}</button>
         <button onClick={saveFavorite}>★ save</button>
         <button onClick={() => setDrawerOpen(true)}>library · {favorites.length}</button>
         <button className={showRef ? "primary" : ""} onClick={() => setShowRef((v) => !v)}>compare</button>
@@ -239,13 +242,15 @@ export function App() {
           <div className="frame" ref={frameRef} onDoubleClick={onDoubleClick as any}>
             <canvas id="out" ref={canvasRef} />
             {showRef && <div className="ref-overlay" style={{ backgroundImage: `url(${activeRef})`, opacity: refOpacity }} />}
-            <div className="handles">
-              {params.points.map((pt, i) => (
-                <div key={i} className={"handle" + (i === sel ? " sel" : "")}
-                  style={{ left: `${pt.x * 100}%`, top: `${pt.y * 100}%`, background: pt.color }}
-                  onPointerDown={onHandleDown(i)} />
-              ))}
-            </div>
+            {showHandles && (
+              <div className="handles">
+                {params.points.map((pt, i) => (
+                  <div key={i} className={"handle" + (i === sel ? " sel" : "")}
+                    style={{ left: `${pt.x * 100}%`, top: `${pt.y * 100}%`, background: pt.color }}
+                    onPointerDown={onHandleDown(i)} />
+                ))}
+              </div>
+            )}
           </div>
         </div>
         <Controls p={params} patch={patch} sel={sel} setSel={setSel}

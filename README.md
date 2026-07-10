@@ -32,10 +32,14 @@ Open **http://localhost:5191** in a browser (Chrome/Safari/Edge — needs WebGL2
 Scale, Business, Enterprise) to load it as a starting point. The header shows a live **match %**
 vs that reference as you tweak.
 
-**Color Points (right panel).**
-- Each point has a color (click the swatch) and a position. The 7 presets load as a **6×4 grid**
-  sampled directly from the reference image.
+**The panel (right).** Every section header collapses/expands (state persists in the browser), and
+**↓ export PNG** is pinned to the bottom of the panel so it's always reachable.
+
+**Color Points.**
+- The swatch grid **mirrors the canvas layout** (6×4 in grid mode) — click a cell to select that
+  point; the detail card below shows its color picker, position, and size.
 - **Drag the dots on the canvas** to move colors (this switches to *mesh* mode — see below).
+  **◎ hide dots** in the top bar clears the overlay so you can judge the artwork clean.
 - **+ point** adds a freeform color; **⟳ extract from ref** re-samples the active reference into a
   fresh 6×4 grid.
 
