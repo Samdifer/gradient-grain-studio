@@ -113,7 +113,8 @@ button.primary { background: linear-gradient(120deg, var(--accent-2), var(--acce
   box-shadow: 0 -10px 24px rgba(0,0,0,.45);
 }
 .export-bar .dims { font-size: 11px; color: var(--dim); flex-shrink: 0; }
-.export-bar button { flex: 1; padding: 11px; }
+.export-bar button { padding: 11px; white-space: nowrap; }
+.export-bar button.primary { flex: 1; }
 
 .match { display: flex; align-items: center; gap: 8px; }
 .match .bar { flex: 1; height: 6px; background: var(--line); border-radius: 4px; overflow: hidden; }
@@ -130,6 +131,11 @@ button.primary { background: linear-gradient(120deg, var(--accent-2), var(--acce
 .effects { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; margin-bottom: 4px; }
 .effects button { font-size: 10.5px; padding: 7px 4px; background: var(--panel-2); border: 1px solid var(--line); border-radius: 6px; }
 .effects button.on { background: linear-gradient(120deg, var(--accent-2), var(--accent)); color: #04121a; font-weight: 700; border-color: transparent; }
+
+/* output size presets */
+.sizes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 10px; }
+.sizes button { font-size: 10.5px; padding: 8px 4px; }
+.sizes button.on { background: linear-gradient(120deg, var(--accent-2), var(--accent)); color: #04121a; font-weight: 700; border-color: transparent; }
 
 /* layout templates */
 .layouts { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }

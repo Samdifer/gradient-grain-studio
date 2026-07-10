@@ -184,6 +184,27 @@ export function App() {
     setParams((p) => { const pts = p.points.slice(); pts[i] = { ...pts[i], x, y }; return { ...p, points: pts }; });
   };
   const onUp = () => { dragging.current = null; };
+
+  // arrow keys nudge the selected point (shift = coarse); mirrors drag's mesh-mode switch
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (!["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].includes(e.key)) return;
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.tagName === "SELECT" || t.isContentEditable)) return;
+      e.preventDefault();
+      const step = e.shiftKey ? 0.05 : 0.01;
+      const dx = e.key === "ArrowLeft" ? -step : e.key === "ArrowRight" ? step : 0;
+      const dy = e.key === "ArrowUp" ? -step : e.key === "ArrowDown" ? step : 0;
+      setParams((p) => {
+        const pt = p.points[sel]; if (!pt) return p;
+        const pts = p.points.slice();
+        pts[sel] = { ...pt, x: Math.min(1, Math.max(0, pt.x + dx)), y: Math.min(1, Math.max(0, pt.y + dy)) };
+        return { ...p, gradientMode: "mesh", points: pts };
+      });
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [sel]);
   const onDoubleClick = (e: React.PointerEvent) => {
     const { x, y } = ptFromEvent(e);
     setParams((p) => ({ ...p, points: [...p.points, { x, y, color: p.points[sel]?.color ?? "#ffffff" }] }));

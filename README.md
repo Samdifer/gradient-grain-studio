@@ -76,7 +76,9 @@ vs that reference as you tweak.
 
 **Tone.** contrast · brightness · vignette.
 
-**Output.** width · height · seed (⟳ randomize re-rolls the grain) · **export PNG**.
+**Output.** size presets (FHD · 4K · square · 4:5 post · 9:16 story) or custom width/height · seed
+(⟳ randomize re-rolls the grain) · **↓ export PNG** (pinned to the panel bottom) · **⧉ CSS** copies
+the design as a CSS `background` approximation (radial-gradient stack + SVG-turbulence grain).
 
 **Point size.** Select a point → the **point N size** slider scales that color's influence radius (mesh mode). Bigger = that color dominates more area.
 

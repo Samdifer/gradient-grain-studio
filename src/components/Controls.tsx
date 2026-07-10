@@ -1,6 +1,16 @@
-import { useState, type ReactNode } from "react";
+import { useRef, useState, type ReactNode } from "react";
 import type { Params, EffectMode } from "../types";
 import type { LayoutName } from "../palettes";
+import { paramsToCSS } from "../cssExport";
+
+const SIZE_PRESETS = [
+  { label: "1200×900", w: 1200, h: 900 },
+  { label: "FHD", w: 1920, h: 1080 },
+  { label: "4K", w: 3840, h: 2160 },
+  { label: "square", w: 2048, h: 2048 },
+  { label: "4:5 post", w: 1080, h: 1350 },
+  { label: "9:16 story", w: 1080, h: 1920 },
+];
 
 function Slider({ label, value, min, max, step, fmt, onChange }: {
   label: string; value: number; min: number; max: number; step: number;
@@ -83,8 +93,8 @@ export function Controls({ p, patch, sel, setSel, addPoint, removePoint, setPoin
           ))}
         </div>
         {spatial
-          ? <p className="mini" style={{ marginTop: 6 }}>The grid mirrors the canvas — click a cell to select that color point.</p>
-          : <p className="mini" style={{ marginTop: 6 }}>Freeform points in canvas order — click to select, drag the dots on the canvas to move.</p>}
+          ? <p className="mini" style={{ marginTop: 6 }}>The grid mirrors the canvas — click a cell to select that color point. Arrow keys nudge it (⇧ = coarse).</p>
+          : <p className="mini" style={{ marginTop: 6 }}>Freeform points in canvas order — click to select, drag the dots on the canvas to move. Arrow keys nudge (⇧ = coarse).</p>}
 
         {cur && (
           <div className="pt-detail">
@@ -229,6 +239,12 @@ export function Controls({ p, patch, sel, setSel, addPoint, removePoint, setPoin
       </Section>
 
       <Section id="output" title="Output">
+        <div className="sizes">
+          {SIZE_PRESETS.map((s) => (
+            <button key={s.label} className={p.width === s.w && p.height === s.h ? "on" : ""}
+              title={`${s.w}×${s.h}`} onClick={() => patch({ width: s.w, height: s.h })}>{s.label}</button>
+          ))}
+        </div>
         <div className="row"><label>width</label><input type="number" value={p.width} style={{ width: 90 }} aria-label="output width" onChange={(e) => patch({ width: Math.max(16, +e.target.value | 0) })} /></div>
         <div className="row"><label>height</label><input type="number" value={p.height} style={{ width: 90 }} aria-label="output height" onChange={(e) => patch({ height: Math.max(16, +e.target.value | 0) })} /></div>
         <div className="row"><label>seed {p.seed.toFixed(0)}</label><button onClick={randomize}>⟳ randomize</button></div>
@@ -236,8 +252,32 @@ export function Controls({ p, patch, sel, setSel, addPoint, removePoint, setPoin
 
       <div className="export-bar">
         <span className="dims">{p.width}×{p.height}</span>
+        <CopyCSSButton p={p} />
         <button className="primary" onClick={exportPNG}>↓ export PNG</button>
       </div>
     </aside>
+  );
+}
+
+function CopyCSSButton({ p }: { p: Params }) {
+  const [copied, setCopied] = useState(false);
+  const timer = useRef<ReturnType<typeof setTimeout>>();
+  const copy = async () => {
+    const css = paramsToCSS(p);
+    try {
+      await navigator.clipboard.writeText(css);
+    } catch {
+      const ta = Object.assign(document.createElement("textarea"), { value: css });
+      document.body.appendChild(ta); ta.select();
+      document.execCommand("copy"); ta.remove();
+    }
+    setCopied(true);
+    clearTimeout(timer.current);
+    timer.current = setTimeout(() => setCopied(false), 1400);
+  };
+  return (
+    <button onClick={copy} title="copy the current design as a CSS background approximation">
+      {copied ? "✓ copied" : "⧉ CSS"}
+    </button>
   );
 }
